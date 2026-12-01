@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Salem Ohelo — vidéaste et réalisateur">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset=".52" stop-color="#F3F3F3"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D71920" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#D71920" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#B5121B" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.481" cy=".38" r=".75">
+      <stop offset="0" stop-color="#D71920" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#D71920" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx=".5" cy=".48" r=".78">
+      <stop offset=".45" stop-color="#F3F3F3" stop-opacity="0"/>
+      <stop offset="1" stop-color="#111111" stop-opacity=".14"/>
+    </radialGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="13.3"/></filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.86" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  
+      <circle cx="540.0206615030958" cy="598.5" r="491.40000000000003" fill="none" stroke="url(#beam)" stroke-width="3.7800000000000002" opacity=".65"/>
+      <circle cx="540.0206615030958" cy="598.5" r="365.4" fill="none" stroke="#D71920" stroke-width="1.5" opacity=".2"/>
+      <circle cx="540.0206615030958" cy="598.5" r="239.4" fill="none" stroke="#D71920" stroke-width="1.5" opacity=".5"/>
+  <rect width="1200" height="630" fill="url(#vignette)"/>
+  <rect width="1200" height="630" filter="url(#grain)" opacity=".05" style="mix-blend-mode:multiply"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="bold" letter-spacing="2.9">
+    <rect x="54" y="34.65" width="16.8" height="8.82" fill="#D71920"/>
+    <text x="86.39999999999999" y="45.989999999999995" font-size="6.3" fill="#111111" opacity=".75">SALEM OHELO — PORTFOLIO</text>
+    <text x="54" y="595.35" font-size="5.2" fill="#111111" opacity=".6">IMAGE · MOUVEMENT · NARRATION</text>
+  </g>
+</svg>

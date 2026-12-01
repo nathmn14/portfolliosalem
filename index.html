@@ -1,0 +1,617 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#111111" />
+    <meta
+      name="description"
+      content="Portfolio de Salem Ohelo, vidéaste, réalisateur et motion designer. Réalisation, direction visuelle, montage et motion design au service d'images qui racontent."
+    />
+    <meta name="author" content="Salem Ohelo" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Salem Ohelo — Vidéaste. Réalisateur. Motion designer." />
+    <meta
+      property="og:description"
+      content="Je transforme les idées en expériences visuelles. Réalisation, direction visuelle, montage et motion design."
+    />
+    <meta property="og:image" content="./images/og-image.svg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="./images/favicon.svg" />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <title>Salem Ohelo — Vidéaste · Réalisateur · Motion designer</title>
+  </head>
+  <body class="bg-cream text-ink antialiased selection:bg-gold-light selection:text-ink-soft">
+    <a href="#contenu" class="skip-link">Aller au contenu</a>
+
+    <!-- NAVIGATION -->
+    <header id="site-header" class="site-header fixed inset-x-0 top-0 z-50">
+      <div class="section-shell flex h-[72px] items-center justify-between gap-4 lg:h-[80px]">
+        <a href="#accueil" class="group flex shrink-0 items-center" aria-label="Salem Ohelo — retour à l'accueil">
+          <span class="font-display text-[22px] font-semibold tracking-[-0.02em] text-ink-soft sm:text-2xl">
+            Salem <span class="text-terracotta transition-colors group-hover:text-gold-dark">Ohelo</span><span class="text-gold">.</span>
+          </span>
+        </a>
+
+        <nav aria-label="Navigation principale" class="hidden items-center gap-7 lg:flex xl:gap-9">
+          <a class="nav-link" href="#accueil" data-nav-link>Accueil</a>
+          <a class="nav-link" href="#a-propos" data-nav-link>À propos</a>
+          <a class="nav-link" href="#expertises" data-nav-link>Expertises</a>
+          <a class="nav-link" href="#realisations" data-nav-link>Galerie</a>
+          <a class="nav-link" href="#processus" data-nav-link>Processus</a>
+          <a class="nav-link" href="#contact" data-nav-link>Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a href="#contact" class="link-cta hidden sm:inline-flex">
+            Parlons ensemble
+            <i data-lucide="arrow-up-right" class="h-3.5 w-3.5" aria-hidden="true"></i>
+          </a>
+          <button
+            id="menu-toggle"
+            type="button"
+            class="flex h-11 w-11 items-center justify-center rounded-lg border border-sand-border text-ink-soft transition-colors hover:border-gold hover:text-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold lg:hidden"
+            aria-label="Ouvrir le menu"
+            aria-controls="mobile-menu"
+            aria-expanded="false"
+          >
+            <span class="hamburger" aria-hidden="true"><span></span><span></span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- MENU MOBILE -->
+    <div id="mobile-menu" class="mobile-menu lg:hidden" aria-hidden="true" inert>
+      <nav aria-label="Navigation mobile" class="flex h-full flex-col justify-center gap-1 px-6 pb-16 pt-24 sm:px-10">
+        <p class="mb-8 font-sans text-[10px] font-semibold uppercase tracking-[0.3em] text-paper/70">Navigation</p>
+        <a class="mobile-link" href="#accueil" data-mobile-link><span>01</span> Accueil</a>
+        <a class="mobile-link" href="#a-propos" data-mobile-link><span>02</span> À propos</a>
+        <a class="mobile-link" href="#expertises" data-mobile-link><span>03</span> Expertises</a>
+        <a class="mobile-link" href="#realisations" data-mobile-link><span>04</span> Galerie</a>
+        <a class="mobile-link" href="#processus" data-mobile-link><span>05</span> Processus</a>
+        <a class="mobile-link" href="#contact" data-mobile-link><span>06</span> Contact</a>
+        <p class="mt-12 max-w-xs font-sans text-sm leading-relaxed text-paper/60">
+          Vidéaste. Réalisateur. Motion designer.
+        </p>
+      </nav>
+    </div>
+
+    <main id="contenu">
+      <!-- HERO -->
+      <section id="accueil" class="relative overflow-hidden bg-ink-soft pb-20 pt-32 sm:pb-28 sm:pt-40 lg:pb-32 lg:pt-44">
+        <div class="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-gold/10 sm:h-96 sm:w-96" aria-hidden="true"></div>
+        <div class="pointer-events-none absolute -bottom-40 -left-28 h-80 w-80 rounded-full bg-terracotta/[0.06]" aria-hidden="true"></div>
+
+        <div class="section-shell relative grid items-center gap-14 lg:grid-cols-[1.05fr_0.95fr] lg:gap-20">
+          <div>
+            <div class="flex items-center gap-3" data-hero-reveal>
+              <span class="h-px w-10 bg-terracotta" aria-hidden="true"></span>
+              <p class="font-sans text-[10px] font-semibold uppercase tracking-[0.24em] text-paper/75 sm:text-[11px]">
+                Portfolio · Salem Ohelo
+              </p>
+            </div>
+
+            <h1 class="mt-6 font-display text-[clamp(3rem,7vw,5.25rem)] font-medium leading-[1.03] tracking-[-0.035em] text-paper" data-hero-reveal>
+              Salem <em class="italic text-gold">Ohelo.</em>
+            </h1>
+
+            <p class="mt-5 max-w-xl font-display text-[clamp(1.35rem,3vw,1.85rem)] italic leading-[1.35] text-paper" data-hero-reveal>
+              Vidéaste, réalisateur et motion designer — je transforme les idées en expériences visuelles.
+            </p>
+
+            <p class="mt-6 max-w-xl font-sans text-sm leading-[1.8] text-paper/70 sm:text-base" data-hero-reveal>
+              De la conception à la livraison finale, je crée des films et des animations qui racontent, valorisent et font vivre les messages.
+            </p>
+
+            <div class="mt-9 flex flex-col gap-3 sm:flex-row sm:items-center" data-hero-reveal>
+              <a href="#realisations" class="btn-gold group">
+                Découvrir mes réalisations
+                <i data-lucide="arrow-right" class="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" aria-hidden="true"></i>
+              </a>
+              <a href="#contact" class="btn-outline btn-outline-light group">
+                Parlons ensemble
+                <i data-lucide="arrow-up-right" class="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true"></i>
+              </a>
+            </div>
+
+            <div id="hero-socials" class="mt-10 flex items-center gap-2" data-hero-reveal aria-label="Réseaux sociaux de Salem Ohelo"></div>
+          </div>
+
+          <div class="media-orbit mx-auto w-full max-w-[420px]" data-hero-media data-hero-reveal>
+            <img
+              data-image="heroPoster"
+              src="./images/photos/IMG_0356.JPG"
+              class="hero-photo relative z-10 aspect-[4/5] w-full rounded-xl border-4 border-paper object-cover shadow-strong"
+              alt="Salem Ohelo prend la parole pendant qu’une caméra filme"
+              width="1154"
+              height="1731"
+              fetchpriority="high"
+            />
+            <div class="absolute -bottom-5 left-1/2 z-20 flex -translate-x-1/2 items-center gap-2.5 whitespace-nowrap rounded-full border border-sand-border bg-paper px-5 py-3 shadow-soft">
+              <span class="h-2 w-2 rounded-full bg-gold" aria-hidden="true"></span>
+              <span class="font-sans text-[9px] font-semibold uppercase tracking-[0.16em] text-sand sm:text-[10px]">Image · Mouvement · Narration</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CHIFFRES STRUCTURELS -->
+      <section class="bg-gold py-12 sm:py-14" aria-label="Le portfolio en chiffres">
+        <div class="section-shell grid grid-cols-2 gap-x-6 gap-y-9 sm:grid-cols-4">
+          <div class="text-center">
+            <p class="font-display text-[clamp(2rem,4vw,3rem)] font-medium leading-none text-paper">04</p>
+            <p class="mt-2 font-sans text-[9px] font-medium uppercase tracking-[0.18em] text-paper/80 sm:text-[10px]">Expertises</p>
+          </div>
+          <div class="text-center">
+            <p class="font-display text-[clamp(2rem,4vw,3rem)] font-medium leading-none text-paper">05</p>
+            <p class="mt-2 font-sans text-[9px] font-medium uppercase tracking-[0.18em] text-paper/80 sm:text-[10px]">Étapes du processus</p>
+          </div>
+          <div class="text-center">
+            <p class="font-display text-[clamp(2rem,4vw,3rem)] font-medium leading-none text-paper">03</p>
+            <p class="mt-2 font-sans text-[9px] font-medium uppercase tracking-[0.18em] text-paper/80 sm:text-[10px]">Principes directeurs</p>
+          </div>
+          <div class="text-center">
+            <p class="font-display text-[clamp(2rem,4vw,3rem)] font-medium leading-none text-paper">06</p>
+            <p class="mt-2 font-sans text-[9px] font-medium uppercase tracking-[0.18em] text-paper/80 sm:text-[10px]">Photos sélectionnées</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SHOWREEL -->
+      <section id="showreel" class="section-y bg-paper" aria-labelledby="showreel-title">
+        <div class="section-shell">
+        <div class="mx-auto max-w-3xl text-center" data-reveal>
+          <p class="eyebrow">01 / Coulisses</p>
+          <h2 id="showreel-title" class="section-title mt-4">
+            Chaque plan a<br />
+            <em class="italic text-gold-dark">son histoire.</em>
+          </h2>
+          <p class="mx-auto mt-5 max-w-2xl font-sans text-sm leading-relaxed text-sand sm:text-base">
+            De la première idée au dernier détail, chaque image est pensée pour transmettre une émotion et servir un message.
+          </p>
+        </div>
+
+        <div class="mt-10 sm:mt-14" data-reveal>
+          <button id="showreel-open" type="button" class="showreel-frame group" aria-label="Découvrir les coulisses">
+            <img data-image="showreelPoster" src="./images/photos/IMG_5328.JPG" class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.04]" alt="Salem prépare une caméra avec un collaborateur" width="1600" height="900" loading="lazy" />
+            <span class="showreel-vignette" aria-hidden="true"></span>
+            <span class="absolute left-5 top-5 flex items-center gap-2 sm:left-7 sm:top-7">
+              <span class="h-1.5 w-1.5 rounded-full bg-gold" aria-hidden="true"></span>
+              <span class="font-sans text-[9px] font-semibold uppercase tracking-[0.24em] text-paper/85 sm:text-[10px]">Photos de tournage</span>
+            </span>
+            <span class="absolute bottom-5 left-5 font-sans text-[9px] uppercase tracking-[0.24em] text-paper/65 sm:bottom-7 sm:left-7">Dans les coulisses</span>
+            <span class="play-button" aria-hidden="true">
+              <i data-lucide="camera" class="h-6 w-6 sm:h-7 sm:w-7"></i>
+            </span>
+            <span class="absolute bottom-5 right-5 hidden items-center gap-2 font-sans text-[10px] font-medium uppercase tracking-[0.2em] text-paper/80 sm:bottom-7 sm:right-7 sm:flex">
+              <span data-showreel-action>Découvrir la galerie</span>
+              <i data-lucide="arrow-up-right" class="h-3.5 w-3.5" aria-hidden="true"></i>
+            </span>
+          </button>
+        </div>
+        </div>
+      </section>
+
+      <!-- À PROPOS -->
+      <section id="a-propos" class="section-y bg-cream-dark" aria-labelledby="about-title">
+        <div class="section-shell grid items-center gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-20">
+          <div class="media-orbit mx-auto w-full max-w-[380px]" data-reveal>
+            <img data-image="aboutPortrait" src="./images/photos/c997277f-82b2-48a1-806c-d3a4488afce5.jpg" class="relative z-10 aspect-[4/5] w-full rounded-2xl object-cover shadow-strong" alt="Portrait de Salem Ohelo sur fond sombre" width="900" height="1120" loading="lazy" />
+          </div>
+
+          <div data-reveal>
+            <p class="eyebrow">02 / À propos</p>
+            <h2 id="about-title" class="section-title mt-4">Filmer ce qui <em class="italic text-gold-dark">compte.</em></h2>
+
+            <div class="mt-6 max-w-2xl space-y-5 font-sans text-sm leading-[1.9] text-sand sm:text-base">
+              <p>
+                Je suis Salem Ohelo, vidéaste et motion designer, spécialisé dans la création de contenus visuels pensés pour raconter, valoriser et faire vivre les idées des marques, des entreprises et des organisations.
+              </p>
+              <p>
+                Mon travail se situe à la rencontre entre créativité, narration visuelle et communication. Je ne conçois pas simplement des vidéos pour produire de belles images : je cherche avant tout à comprendre le message, le contexte et l'objectif derrière chaque projet.
+              </p>
+              <p>
+                De la conception à la livraison finale, j'interviens sur la réalisation, le tournage, la direction visuelle, le montage, l'étalonnage et le motion design.
+              </p>
+            </div>
+
+            <blockquote class="quote-block mt-9">
+              <p class="font-display text-[clamp(1.2rem,2.4vw,1.6rem)] italic leading-[1.5] text-ink-soft">
+                « Une bonne caméra ne suffit pas à faire une bonne vidéo. Il faut savoir quoi filmer, pourquoi le filmer et surtout comment le raconter. »
+              </p>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <!-- EXPERTISES -->
+      <section id="expertises" class="section-y bg-paper" aria-labelledby="expertises-title">
+        <div class="section-shell">
+        <div class="mx-auto max-w-3xl text-center" data-reveal>
+          <p class="eyebrow">03 / Expertises</p>
+          <h2 id="expertises-title" class="section-title mt-4">Quatre façons <em class="italic text-gold-dark">de raconter.</em></h2>
+          <p class="mx-auto mt-5 max-w-2xl font-sans text-sm leading-relaxed text-sand sm:text-base">
+            Du tournage à la dernière frame, chaque étape sert une intention.
+          </p>
+        </div>
+
+        <div class="mt-12 grid gap-6 md:grid-cols-2" id="expertise-list" data-reveal>
+          <article class="expertise-item is-open" data-expertise>
+            <h3>
+              <button type="button" class="expertise-trigger group" aria-expanded="true" aria-controls="expertise-panel-1">
+                <span class="expertise-number">01</span>
+                <span class="expertise-name">Réalisation audiovisuelle</span>
+                <span class="expertise-plus" aria-hidden="true"><i data-lucide="plus" class="h-4 w-4 transition-transform duration-300"></i></span>
+              </button>
+            </h3>
+            <div id="expertise-panel-1" class="expertise-panel">
+              <ul class="tag-list">
+                <li>Vidéos corporate</li><li>Films institutionnels</li><li>Interviews</li><li>Témoignages</li><li>Couverture événementielle</li><li>Vidéos promotionnelles</li><li>Contenus publicitaires</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="expertise-item" data-expertise>
+            <h3>
+              <button type="button" class="expertise-trigger group" aria-expanded="false" aria-controls="expertise-panel-2">
+                <span class="expertise-number">02</span>
+                <span class="expertise-name">Motion Design</span>
+                <span class="expertise-plus" aria-hidden="true"><i data-lucide="plus" class="h-4 w-4 transition-transform duration-300"></i></span>
+              </button>
+            </h3>
+            <div id="expertise-panel-2" class="expertise-panel" inert>
+              <ul class="tag-list">
+                <li>Animation de logos</li><li>Typographies animées</li><li>Habillages graphiques</li><li>Infographies animées</li><li>Animations 2D</li><li>Vidéos explicatives</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="expertise-item" data-expertise>
+            <h3>
+              <button type="button" class="expertise-trigger group" aria-expanded="false" aria-controls="expertise-panel-3">
+                <span class="expertise-number">03</span>
+                <span class="expertise-name">Montage & Postproduction</span>
+                <span class="expertise-plus" aria-hidden="true"><i data-lucide="plus" class="h-4 w-4 transition-transform duration-300"></i></span>
+              </button>
+            </h3>
+            <div id="expertise-panel-3" class="expertise-panel" inert>
+              <ul class="tag-list">
+                <li>Montage vidéo</li><li>Narration et rythme</li><li>Sound design</li><li>Synchronisation audio</li><li>Transitions</li><li>Finitions audiovisuelles</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="expertise-item" data-expertise>
+            <h3>
+              <button type="button" class="expertise-trigger group" aria-expanded="false" aria-controls="expertise-panel-4">
+                <span class="expertise-number">04</span>
+                <span class="expertise-name">Direction visuelle & Colorimétrie</span>
+                <span class="expertise-plus" aria-hidden="true"><i data-lucide="plus" class="h-4 w-4 transition-transform duration-300"></i></span>
+              </button>
+            </h3>
+            <div id="expertise-panel-4" class="expertise-panel" inert>
+              <ul class="tag-list">
+                <li>Direction artistique</li><li>Cadrage</li><li>Gestion de la lumière</li><li>Composition visuelle</li><li>Étalonnage</li><li>Identité visuelle des productions</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+        </div>
+      </section>
+
+      <!-- RÉALISATIONS -->
+      <section id="realisations" class="section-y bg-cream-dark" aria-labelledby="portfolio-title">
+        <div class="section-shell">
+          <div class="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+            <div data-reveal>
+              <p class="eyebrow">04 / Réalisations</p>
+              <h2 id="portfolio-title" class="section-title mt-4">Un regard, <em class="italic text-gold-dark">des intentions.</em></h2>
+            </div>
+            <p class="max-w-sm font-sans text-xs leading-relaxed text-sand sm:text-sm" data-reveal>
+              Une sélection de portraits, de moments de tournage et de rencontres capturés sur le terrain.
+            </p>
+          </div>
+
+          <div class="mt-9 flex flex-wrap gap-2 sm:mt-12" role="group" aria-label="Filtrer la galerie photo par catégorie" id="portfolio-filters" data-reveal>
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">Tout</button>
+            <button type="button" class="filter-btn" data-filter="portrait" aria-pressed="false">Portraits</button>
+            <button type="button" class="filter-btn" data-filter="tournage" aria-pressed="false">Tournages</button>
+            <button type="button" class="filter-btn" data-filter="rencontre" aria-pressed="false">Rencontres</button>
+          </div>
+
+          <div id="portfolio-grid" class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3" aria-live="polite">
+            <button type="button" class="project-card group block w-full min-w-0" data-project-id="portrait-studio" aria-label="Voir le détail : Portrait en studio">
+              <span class="project-media block">
+                <img src="./images/photos/c997277f-82b2-48a1-806c-d3a4488afce5.jpg" alt="Salem assis pour un portrait sur fond sombre" width="1200" height="900" loading="lazy" decoding="async" />
+                <span class="absolute inset-0 bg-gradient-to-t from-ink-soft/85 via-ink-soft/10 to-transparent" aria-hidden="true"></span>
+                <span class="absolute bottom-4 left-4 font-sans text-[9px] font-semibold uppercase tracking-[0.2em] text-paper/85 sm:bottom-5 sm:left-5">01 — Portrait</span>
+              </span>
+              <span class="block p-5 sm:p-6">
+                <span class="block font-sans text-[10px] font-semibold uppercase tracking-[0.2em] text-terracotta">Portrait</span>
+                <span class="mt-2 block font-display text-lg font-semibold text-ink-soft sm:text-xl">Portrait en studio</span>
+                <span class="mt-2 line-clamp-2 block font-sans text-xs leading-relaxed text-sand">Portrait de Salem réalisé sur fond sombre.</span>
+              </span>
+            </button>
+            <button type="button" class="project-card group block w-full min-w-0" data-project-id="tournage-camera" aria-label="Voir le détail : En tournage">
+              <span class="project-media block">
+                <img src="./images/photos/IMG_5331.JPG" alt="Salem équipé de sa caméra pendant un tournage en extérieur" width="1200" height="900" loading="lazy" decoding="async" />
+                <span class="absolute inset-0 bg-gradient-to-t from-ink-soft/85 via-ink-soft/10 to-transparent" aria-hidden="true"></span>
+                <span class="absolute bottom-4 left-4 font-sans text-[9px] font-semibold uppercase tracking-[0.2em] text-paper/85 sm:bottom-5 sm:left-5">02 — Tournage</span>
+              </span>
+              <span class="block p-5 sm:p-6">
+                <span class="block font-sans text-[10px] font-semibold uppercase tracking-[0.2em] text-terracotta">Tournage</span>
+                <span class="mt-2 block font-display text-lg font-semibold text-ink-soft sm:text-xl">En tournage</span>
+                <span class="mt-2 line-clamp-2 block font-sans text-xs leading-relaxed text-sand">Salem avec sa caméra pendant un tournage en extérieur.</span>
+              </span>
+            </button>
+            <button type="button" class="project-card group block w-full min-w-0" data-project-id="preparation-tournage" aria-label="Voir le détail : Préparation du tournage">
+              <span class="project-media block">
+                <img src="./images/photos/IMG_5328.JPG" alt="Salem prépare une caméra avec un collaborateur" width="1200" height="900" loading="lazy" decoding="async" />
+                <span class="absolute inset-0 bg-gradient-to-t from-ink-soft/85 via-ink-soft/10 to-transparent" aria-hidden="true"></span>
+                <span class="absolute bottom-4 left-4 font-sans text-[9px] font-semibold uppercase tracking-[0.2em] text-paper/85 sm:bottom-5 sm:left-5">03 — Tournage</span>
+              </span>
+              <span class="block p-5 sm:p-6">
+                <span class="block font-sans text-[10px] font-semibold uppercase tracking-[0.2em] text-terracotta">Tournage</span>
+                <span class="mt-2 block font-display text-lg font-semibold text-ink-soft sm:text-xl">Préparation du tournage</span>
+                <span class="mt-2 line-clamp-2 block font-sans text-xs leading-relaxed text-sand">Un moment de préparation caméra avant une prise.</span>
+              </span>
+            </button>
+            <button type="button" class="project-card group block w-full min-w-0" data-project-id="portrait-salem" aria-label="Voir le détail : Portrait de Salem">
+              <span class="project-media block">
+                <img src="./images/photos/IMG_0500.JPG" alt="Salem debout, vêtu de noir, dans un espace lumineux" width="1200" height="900" loading="lazy" decoding="async" />
+                <span class="absolute inset-0 bg-gradient-to-t from-ink-soft/85 via-ink-soft/10 to-transparent" aria-hidden="true"></span>
+                <span class="absolute bottom-4 left-4 font-sans text-[9px] font-semibold uppercase tracking-[0.2em] text-paper/85 sm:bottom-5 sm:left-5">04 — Portrait</span>
+              </span>
+              <span class="block p-5 sm:p-6">
+                <span class="block font-sans text-[10px] font-semibold uppercase tracking-[0.2em] text-terracotta">Portrait</span>
+                <span class="mt-2 block font-display text-lg font-semibold text-ink-soft sm:text-xl">Portrait de Salem</span>
+                <span class="mt-2 line-clamp-2 block font-sans text-xs leading-relaxed text-sand">Portrait de Salem dans un espace lumineux.</span>
+              </span>
+            </button>
+            <button type="button" class="project-card group block w-full min-w-0" data-project-id="rencontre-equipe" aria-label="Voir le détail : Rencontre d’équipe">
+              <span class="project-media block">
+                <img src="./images/photos/IMG_0497.JPG" alt="Groupe de participants réunis avec leurs certificats" width="1200" height="900" loading="lazy" decoding="async" />
+                <span class="absolute inset-0 bg-gradient-to-t from-ink-soft/85 via-ink-soft/10 to-transparent" aria-hidden="true"></span>
+                <span class="absolute bottom-4 left-4 font-sans text-[9px] font-semibold uppercase tracking-[0.2em] text-paper/85 sm:bottom-5 sm:left-5">05 — Rencontre</span>
+              </span>
+              <span class="block p-5 sm:p-6">
+                <span class="block font-sans text-[10px] font-semibold uppercase tracking-[0.2em] text-terracotta">Rencontre</span>
+                <span class="mt-2 block font-display text-lg font-semibold text-ink-soft sm:text-xl">Rencontre d’équipe</span>
+                <span class="mt-2 line-clamp-2 block font-sans text-xs leading-relaxed text-sand">Un portrait de groupe lors d’une rencontre autour du cinéma.</span>
+              </span>
+            </button>
+            <button type="button" class="project-card group block w-full min-w-0" data-project-id="prise-de-parole" aria-label="Voir le détail : Prise de parole">
+              <span class="project-media block">
+                <img src="./images/photos/IMG_0373.JPG" alt="Salem prend la parole devant un groupe" width="1200" height="900" loading="lazy" decoding="async" />
+                <span class="absolute inset-0 bg-gradient-to-t from-ink-soft/85 via-ink-soft/10 to-transparent" aria-hidden="true"></span>
+                <span class="absolute bottom-4 left-4 font-sans text-[9px] font-semibold uppercase tracking-[0.2em] text-paper/85 sm:bottom-5 sm:left-5">06 — Rencontre</span>
+              </span>
+              <span class="block p-5 sm:p-6">
+                <span class="block font-sans text-[10px] font-semibold uppercase tracking-[0.2em] text-terracotta">Rencontre</span>
+                <span class="mt-2 block font-display text-lg font-semibold text-ink-soft sm:text-xl">Prise de parole</span>
+                <span class="mt-2 line-clamp-2 block font-sans text-xs leading-relaxed text-sand">Salem partage son expérience devant un groupe.</span>
+              </span>
+            </button>
+          </div>
+          <p id="portfolio-empty" class="hidden py-12 text-center font-sans text-sm text-sand" role="status">Aucune photo dans cette catégorie pour le moment.</p>
+        </div>
+      </section>
+
+      <!-- PROCESSUS -->
+      <section id="processus" class="section-y bg-paper" aria-labelledby="process-title">
+        <div class="section-shell">
+        <div class="mx-auto max-w-3xl text-center" data-reveal>
+          <p class="eyebrow">05 / Processus créatif</p>
+          <h2 id="process-title" class="section-title mt-4">Du brief à <em class="italic text-gold-dark">l'image finale.</em></h2>
+        </div>
+
+        <ol class="process-timeline mt-14 sm:mt-16" data-reveal>
+          <li class="process-step" data-reveal>
+            <span class="process-dot" aria-hidden="true"></span>
+            <span class="font-display text-3xl font-medium text-gold-dark">01</span>
+            <h3 class="mt-4 font-display text-lg font-semibold tracking-tight text-ink-soft sm:text-xl">Compréhension du besoin</h3>
+            <p class="mt-2 font-sans text-xs leading-relaxed text-sand sm:text-sm">Écoute, contexte, objectifs et intention : poser les bonnes questions avant d'écrire la première image.</p>
+          </li>
+          <li class="process-step" data-reveal>
+            <span class="process-dot" aria-hidden="true"></span>
+            <span class="font-display text-3xl font-medium text-gold-dark">02</span>
+            <h3 class="mt-4 font-display text-lg font-semibold tracking-tight text-ink-soft sm:text-xl">Conception créative</h3>
+            <p class="mt-2 font-sans text-xs leading-relaxed text-sand sm:text-sm">Traitement, structure narrative, direction visuelle et repères esthétiques.</p>
+          </li>
+          <li class="process-step" data-reveal>
+            <span class="process-dot" aria-hidden="true"></span>
+            <span class="font-display text-3xl font-medium text-gold-dark">03</span>
+            <h3 class="mt-4 font-display text-lg font-semibold tracking-tight text-ink-soft sm:text-xl">Préparation et production</h3>
+            <p class="mt-2 font-sans text-xs leading-relaxed text-sand sm:text-sm">Plan de tournage, lumière, cadrage et capture, avec le souci du détail à chaque prise.</p>
+          </li>
+          <li class="process-step" data-reveal>
+            <span class="process-dot" aria-hidden="true"></span>
+            <span class="font-display text-3xl font-medium text-gold-dark">04</span>
+            <h3 class="mt-4 font-display text-lg font-semibold tracking-tight text-ink-soft sm:text-xl">Montage et postproduction</h3>
+            <p class="mt-2 font-sans text-xs leading-relaxed text-sand sm:text-sm">Rythme, narration, sound design, étalonnage et finitions.</p>
+          </li>
+          <li class="process-step" data-reveal>
+            <span class="process-dot" aria-hidden="true"></span>
+            <span class="font-display text-3xl font-medium text-gold-dark">05</span>
+            <h3 class="mt-4 font-display text-lg font-semibold tracking-tight text-ink-soft sm:text-xl">Livraison finale</h3>
+            <p class="mt-2 font-sans text-xs leading-relaxed text-sand sm:text-sm">Formats adaptés à chaque usage et accompagnement jusqu'à la mise en ligne.</p>
+          </li>
+        </ol>
+        </div>
+      </section>
+
+      <!-- VISION -->
+      <section id="vision" class="section-y bg-ink-soft" aria-labelledby="vision-title">
+        <div class="section-shell">
+          <div class="mx-auto max-w-3xl text-center" data-reveal>
+            <p class="eyebrow text-paper/70">06 / Vision & approche</p>
+            <h2 id="vision-title" class="section-title mt-4 text-paper">Trois mots, <em class="italic text-gold">une intention.</em></h2>
+            <p class="mt-5 font-display text-lg italic text-paper/75 sm:text-xl">Faire ressentir avant de montrer.</p>
+          </div>
+
+          <div class="mt-12 grid gap-6 md:grid-cols-3 sm:mt-16" data-reveal>
+            <article class="vision-card group">
+              <span class="vision-icon">01</span>
+              <h3 class="mt-6 font-display text-2xl font-semibold text-ink-soft transition-colors group-hover:text-gold-dark">Esthétique</h3>
+              <p class="mt-2 font-display text-base italic text-sand">Attirer le regard.</p>
+            </article>
+            <article class="vision-card group">
+              <span class="vision-icon vision-icon-terra">02</span>
+              <h3 class="mt-6 font-display text-2xl font-semibold text-ink-soft transition-colors group-hover:text-gold-dark">Narration</h3>
+              <p class="mt-2 font-display text-base italic text-sand">Retenir l'attention.</p>
+            </article>
+            <article class="vision-card group">
+              <span class="vision-icon vision-icon-sage">03</span>
+              <h3 class="mt-6 font-display text-2xl font-semibold text-ink-soft transition-colors group-hover:text-gold-dark">Stratégie</h3>
+              <p class="mt-2 font-display text-base italic text-sand">Transmettre le bon message.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="section-y bg-cream-dark" aria-labelledby="contact-title">
+        <div class="section-shell">
+        <div class="grid gap-12 lg:grid-cols-12 lg:gap-16">
+          <div class="lg:col-span-5" data-reveal>
+            <p class="eyebrow">07 / Contact</p>
+            <h2 id="contact-title" class="section-title mt-4">
+              Vous avez une idée ?<br />
+              <em class="italic text-gold-dark">Donnons-lui vie.</em>
+            </h2>
+            <p class="mt-6 max-w-md font-sans text-sm leading-relaxed text-sand sm:text-base">
+              Un projet, une question ou simplement une envie d'échanger : choisissez le canal qui vous convient.
+            </p>
+
+            <div id="contact-channels" class="mt-9 space-y-3"></div>
+            <div id="contact-socials" class="mt-6 flex flex-wrap gap-2"></div>
+            <p id="contact-config-notice" class="mt-6 hidden max-w-md rounded-xl border border-gold/40 bg-gold-light/40 p-4 font-sans text-xs leading-relaxed text-sand"></p>
+          </div>
+
+          <div class="lg:col-span-7" data-reveal>
+            <form id="contact-form" class="form-card" novalidate>
+              <p class="mb-7 font-display text-xl font-semibold text-ink-soft">Parlons de votre projet</p>
+              <div class="grid gap-5 sm:grid-cols-2">
+                <label class="field">
+                  <span class="field-label">Votre nom</span>
+                  <input type="text" name="name" autocomplete="name" placeholder="Nom complet" required minlength="2" />
+                </label>
+                <label class="field">
+                  <span class="field-label">Votre e-mail</span>
+                  <input type="email" name="email" autocomplete="email" placeholder="vous@exemple.com" required />
+                </label>
+              </div>
+              <label class="field mt-5">
+                <span class="field-label">Type de projet</span>
+                <select name="project">
+                  <option value="">Sélectionnez une option</option>
+                  <option>Film corporate / institutionnel</option>
+                  <option>Événementiel</option>
+                  <option>Publicité</option>
+                  <option>Motion design</option>
+                  <option>Autre projet</option>
+                </select>
+              </label>
+              <label class="field mt-5">
+                <span class="field-label">Votre message</span>
+                <textarea name="message" rows="5" placeholder="Parlez-moi de votre projet..." required minlength="10"></textarea>
+              </label>
+              <div class="mt-7 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+                <button id="contact-submit" type="submit" class="btn-gold group" disabled>
+                  Envoi non configuré
+                  <i data-lucide="lock-keyhole" class="h-4 w-4" aria-hidden="true"></i>
+                </button>
+                <p id="contact-form-notice" class="max-w-xs font-sans text-[11px] leading-relaxed text-sand"></p>
+              </div>
+            </form>
+          </div>
+        </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- APPEL FINAL -->
+    <section class="bg-gold py-20 text-center sm:py-28" aria-labelledby="cta-final-title">
+      <div class="section-shell">
+        <p class="font-sans text-[10px] font-semibold uppercase tracking-[0.24em] text-paper/80 sm:text-[11px]">Un projet en tête ?</p>
+        <h2 id="cta-final-title" class="mx-auto mt-5 max-w-3xl font-display text-[clamp(2rem,5vw,3.5rem)] font-medium leading-[1.1] tracking-[-0.025em] text-paper">
+          Créer sans <em class="italic text-paper">limites.</em>
+        </h2>
+        <p class="mx-auto mt-5 max-w-xl font-sans text-sm leading-relaxed text-paper/80 sm:text-base">
+          Une idée, un message, une image à faire vivre : parlons-en.
+        </p>
+        <a href="#contact" class="btn-light mt-8">Démarrer un projet <i data-lucide="arrow-up-right" class="h-4 w-4" aria-hidden="true"></i></a>
+        <div id="footer-socials" class="mt-9 flex items-center justify-center gap-2" aria-label="Réseaux sociaux de Salem Ohelo"></div>
+      </div>
+    </section>
+
+    <footer class="bg-ink-soft pb-8 text-paper">
+      <div class="section-shell grid gap-10 border-b border-cream/10 py-14 sm:grid-cols-2 lg:grid-cols-4">
+        <div>
+          <p class="font-display text-xl font-semibold tracking-[-0.02em]">Salem <span class="text-gold">Ohelo.</span></p>
+          <p class="mt-4 max-w-xs font-sans text-sm leading-relaxed text-paper/60">
+            Vidéaste, réalisateur et motion designer. Des images pensées pour raconter et faire ressentir.
+          </p>
+        </div>
+        <div>
+          <p class="footer-heading">Navigation</p>
+          <ul class="mt-5 space-y-3 font-sans text-sm text-paper/65">
+            <li><a class="footer-link" href="#accueil">Accueil</a></li>
+            <li><a class="footer-link" href="#a-propos">À propos</a></li>
+            <li><a class="footer-link" href="#expertises">Expertises</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-heading">Portfolio</p>
+          <ul class="mt-5 space-y-3 font-sans text-sm text-paper/65">
+            <li><a class="footer-link" href="#showreel">Coulisses</a></li>
+            <li><a class="footer-link" href="#realisations">Galerie photo</a></li>
+            <li><a class="footer-link" href="#processus">Processus</a></li>
+            <li><a class="footer-link" href="#vision">Vision</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-heading">Échangeons</p>
+          <ul class="mt-5 space-y-3 font-sans text-sm text-paper/65">
+            <li><a class="footer-link" href="#contact">Formulaire de contact</a></li>
+            <li><a class="footer-link" href="#contact">Réseaux sociaux</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="section-shell flex flex-col gap-4 py-7 sm:flex-row sm:items-center sm:justify-between">
+        <p id="footer-year" class="font-sans text-[10px] font-medium uppercase tracking-[0.2em] text-paper/45"></p>
+        <p class="font-sans text-[10px] font-medium uppercase tracking-[0.2em] text-paper/45">Image · Mouvement · Narration</p>
+        <a href="#accueil" class="flex h-9 w-9 items-center justify-center rounded-full border border-paper/20 text-paper/70 transition-colors hover:border-gold hover:text-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold" aria-label="Retour en haut de page">
+          <i data-lucide="arrow-up" class="h-4 w-4" aria-hidden="true"></i>
+        </a>
+      </div>
+    </footer>
+
+    <!-- MODALES -->
+    <dialog id="showreel-dialog" class="media-dialog" aria-labelledby="showreel-dialog-title">
+      <div class="flex items-center justify-between gap-4 border-b border-sand-border px-5 py-4 sm:px-7">
+        <div>
+          <p class="font-sans text-[9px] font-semibold uppercase tracking-[0.24em] text-terracotta">Showreel</p>
+          <h2 id="showreel-dialog-title" class="mt-1 font-display text-base font-semibold text-ink-soft sm:text-lg">Salem Ohelo — Vidéaste · Réalisateur</h2>
+        </div>
+        <button type="button" class="dialog-close" data-close-dialog aria-label="Fermer le showreel">
+          <i data-lucide="x" class="h-5 w-5" aria-hidden="true"></i>
+        </button>
+      </div>
+      <div class="p-4 sm:p-6">
+        <div id="showreel-player" class="relative aspect-video w-full overflow-hidden rounded-xl bg-cream-dark"></div>
+        <p id="showreel-dialog-note" class="mt-4 px-1 font-sans text-xs leading-relaxed text-sand"></p>
+      </div>
+    </dialog>
+
+    <dialog id="project-dialog" class="media-dialog" aria-labelledby="project-dialog-title">
+      <div id="project-dialog-content"></div>
+    </dialog>
+
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>
